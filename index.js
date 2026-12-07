@@ -43,4 +43,8 @@ app.get("/compras", authtoken, (req,res)=>{
     res.json({message: "Essas são as suas compras: TATATA"})
 })
 
+app.get("/EmissãoNF", authtoken, (req,res)=>{
+    res.json({message: "EmissãoNF"})
+})
+
 app.listen(port, ()=>console.log("servidor rodando"))
